@@ -1,0 +1,7 @@
+# Ignore binary map files and DB files
+*.pk3
+*.db
+*.gm
+*.way
+*.zip
+*.swp

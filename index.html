@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="it-trentino">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ET Legacy - Guida per Borghigiani</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+        <nav class="sidebar">
+            <div class="sidebar__header">
+                <h2>ET Legacy</h2>
+                <p class="subtitle">Guida per Borghigiani</p>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#instalassion" class="nav-link active" data-section="instalassion">⚙️ Instalazion e Conesion</a></li>
+                <li><a href="#rcon" class="nav-link" data-section="rcon">🛠️ Comandi RCON</a></li>
+                <li><a href="#bots" class="nav-link" data-section="bots">🤖 Zugar coi Bots</a></li>
+            </ul>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Instalassion e Conession Section -->
+            <section id="instalassion" class="content-section">
+                <h1>Instalazion e Conesion - Anca me nona la é bona!</h1>
+                <div class="card">
+                    <div class="card__body">
+                        <h3>Prima roba: Descaregar ET Legacy</h3>
+                        <p>Alora, come prima roba, te ghè da nar su <a href="https://etlegacy.com" target="_blank"><strong>etlegacy.com</strong></a> e descaregarte sto benedeto programa. L'é a gratis, no sen miga mati!</p>
+                        
+                        <p>Ocio però, eh! Come tuti i programi de incoi, l'é pù grant de na casa. Vaga pian co la conession, senò te toca spetar come quando se va a tor la pension!</p>
+                        
+                        <h3>Seconda roba: I famosi PAK files</h3>
+                        <p><strong>Pota, cossa iè sti PAK?</strong> Te spiego subit: iè come le valise quando te vai en vacanza. Senza de quei, no te pòi zugar!</p>
+                        
+                        <p>Te serve propri questi:</p>
+                        <ul>
+                            <li><code>pak0.pk3</code> - El primo, el pù important</li>
+                            <li><code>pak1.pk3</code> - El secondo, no'l val de men</li>
+                            <li><code>pak2.pk3</code> - El terzo, par serar el sercio</li>
+                        </ul>
+                        <p>Descaréghei <a href="/etmain/pak_essenziali.zip" target="_blank"><strong>da qua</strong></a>, verzi l'archivio e métili 'n de la cartela <code>etmain</code> dove che l'é instalà el zògo!</p>
+                        
+                        <h3>Terza roba: Conesion al server</h3>
+                        <p><strong>I dati del server (scrivili su 'n tochet de carta!):</strong></p>
+                        <div class="server-info">
+                            <p><strong>IP del server:</strong> <code>w.alessandrocapra.me</code></p>
+                            <p><strong>Password:</strong> <code>gigiculo</code></p>
+                        </div>
+                        
+                        <p>Sì, te ghè capì ben: la password l'é "gigiculo"! No rider, l'é na password seria! Almeno no l'é "123456" come quela de me nona!</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- RCON Commands Section -->
+            <section id="rcon" class="content-section">
+                <h1>Comandi /rcon pù utili - Par comandar come 'n vero capo</h1>
+                <div class="card">
+                    <div class="card__body">
+                        <p>Se te ghè i permessi giusti, con /rcon te pòi far de tut! Eccoli qua i comandi che te serve saver:</p>
+                        <ul>
+                            <li>
+                                <div class="command-box">
+                                    <code>/rcon nextmap</code>
+                                </div>
+                                <span>- Mostra qual l'é la prossima mapa en la rotazion (Ocio: en modalità rotazion classica, no'l funziona sèmper par saltar la mapa!)</span>
+                            </li>
+                            <li>
+                                <div class="command-box">
+                                    <code>/rcon vstr nextmap</code>
+                                </div>
+                                <span>- Passa subit a la prossima mapa en la rotazion (domà se te stè usando objectivecycle.cfg)</span>
+                            </li>
+                            <li>
+                                <div class="command-box">
+                                    <code>/rcon map &lt;nome_mapa&gt;</code>
+                                </div>
+                                <span>- Carga diretamente na mapa specifica (varda la lista qua sota!)</span>
+                            </li>
+                            <li>
+                                <div class="command-box">
+                                    <code>/rcon status</code>
+                                </div>
+                                <span>- Mostra informazion su chi che gh'é dentro e che mapa se zuga</span>
+                            </li>
+                            <li>
+                                <div class="command-box">
+                                    <code>/rcon kick &lt;nome_zugador&gt;</code>
+                                </div>
+                                <span>- Cacia fora un zugador (se propri serve)</span>
+                            </li>
+                            <li>
+                                <div class="command-box">
+                                    <code>/rcon bot ab X</code>
+                                </div>
+                                <span>- Zonta X bots (cambia X con en numero)</span>
+                            </li>
+                            <li>
+                                <div class="command-box">
+                                    <code>/rcon bot remove</code>
+                                </div>
+                                <span>- Tra via tuti i bots</span>
+                            </li>
+                        </ul>
+                        <div class="status status--info">
+                            <strong>Nota:</strong> Recordete de autenticarte prima con <code>/rconpassword gigiculo</code>!
+                        </div>
+                        <h3>Lista dei nomi mapa da usar con <code>/rcon map</code></h3>
+                        <div class="map-list">
+                            <ul class="map-grid">
+                                <li>adlernest_2</li>
+                                <li>alchemycastle_b3</li>
+                                <li>Alps_trail</li>
+                                <li>baserace_b3</li>
+                                <li>battery</li>
+                                <li>branx</li>
+                                <li>braundorf_b4</li>
+                                <li>braundorf_final</li>
+                                <li>breakout</li>
+                                <li>bremen_final</li>
+                                <li>capuzzo</li>
+                                <li>etl_beach</li>
+                                <li>etl_frostbite_v8</li>
+                                <li>etl_ice_v3</li>
+                                <li>et_mor2_night_final</li>
+                                <li>fa_italy_b3</li>
+                                <li>fa_italy_v1</li>
+                                <li>fa_oasis_b3</li>
+                                <li>frostbite</li>
+                                <li>fueldump</li>
+                                <li>goldrush</li>
+                                <li>goldrush-gals</li>
+                                <li>goldrush_germany</li>
+                                <li>goldrush_london</li>
+                                <li>italyfp3</li>
+                                <li>italyremake_tnt</li>
+                                <li>kerkyra</li>
+                                <li>lighthouse2</li>
+                                <li>navarone</li>
+                                <li>northpole</li>
+                                <li>nuclear_delivery_b2</li>
+                                <li>oasis</li>
+                                <li>oasis_eu</li>
+                                <li>pirates</li>
+                                <li>radar</li>
+                                <li>raid_final</li>
+                                <li>railgun</li>
+                                <li>river_port</li>
+                                <li>saberpeak</li>
+                                <li>snatch3</li>
+                                <li>sub2</li>
+                                <li>supplydepot2</li>
+                                <li>sw_oasis_b3</li>
+                                <li>UJE_amsterdam_final</li>
+                                <li>UJE_factory</li>
+                                <li>venice</li>
+                                <li>venice_ne4</li>
+                                <li>warbell</li>
+                                <li>warmissile_beta1</li>
+                            </ul>
+                        </div>
+                        <div class="status status--success">
+                            <strong>Consiglio:</strong> Se te sbagli el nome, el server el te dirà che la mapa no la se trova. Copia e 'ncola da la lista qua sora!
+                        </div>
+
+                        <hr style="margin: 32px 0; border-color: var(--color-border);">
+
+                        <h3>Comandi Admin de Nitmod</h3>
+                        <p>Par usar sti comandi, te ghè da seguir sti passi:</p>
+                        <ol>
+                            <li style="margin-bottom: 8px;">Prima de tut, autentichete col server usando: <code>/rconpassword gigiculo</code></li>
+                            <li style="margin-bottom: 8px;">Dopo, date i poteri de admin con: <code>/rcon !setlevel [el to nome] 2</code> (cambia [el to nome] col to nome en zògo)</li>
+                            <li>Adès te pòi usar i comandi direttamente 'n de la console del zògo, recordete de méter el <code>!</code> prima del comando. Se te meti en nome dopo el comando, te colpirai domà quel zugador. Se no te meti nisun nome, te li ciapi tuti.</li>
+                        </ol>
+
+                        <h4 style="margin-top: 24px;">Comandi "Give"</h4>
+                        <ul>
+                            <li><code>!give &lt;zugador&gt; weapon &lt;nomeArma&gt;</code> - Ghe da n'arma specifica. <em>Es: !give Alice weapon panzerfaust</em></li>
+                            <li><code>!give &lt;zugador&gt; ammo &lt;nomeArma&gt;</code> - Récarga le munizion per n'arma. <em>Es: !give Bob ammo panzerfaust</em></li>
+                            <li><code>!give &lt;zugador&gt; skills</code> - Porta al massim tute le abilità de classe.</li>
+                            <li><code>!give &lt;zugador&gt; charge</code> - Récarga tute le bare de carica de classe (adrenalina, defibrilatori, etc.).</li>
+                            <li><code>!give &lt;zugador&gt; all</code> - Ghe da tut: armi, munizion, abilità, carica, vita.</li>
+                            <li><code>!give &lt;zugador&gt; health &lt;quantità&gt;</code> - Ripristina la vita. <em>Es: !give Alice health 50</em></li>
+                            <li><code>!give &lt;zugador&gt; ammoPack &lt;quantità&gt;</code> - Lassa dei pachi de munizion. <em>Es: !give Bob ammoPack 10</em></li>
+                            <li><code>!give &lt;zugador&gt; item &lt;nomeOgeto&gt;</code> - Ghe da esplosivi o ogeti speciali. <em>Es: !give Alice item dynamite</em></li>
+                            <li><code>!give &lt;zugador&gt; tool &lt;nomeAtrézo&gt;</code> - Ghe da atrézi de classe. <em>Es: !give Bob tool repairtool</em></li>
+                            <li><code>!give &lt;zugador&gt; strip</code> - Ghe cava via tut a un zugador.</li>
+                        </ul>
+
+                        <h4 style="margin-top: 24px;">Comandi Divertenti e par far Casin</h4>
+                        <ul>
+                            <li><code>!splat &lt;zugador&gt;</code> - Fa s-ciopar un zugador.</li>
+                            <li><code>!burn &lt;zugador&gt;</code> - Brusa un zugador.</li>
+                            <li><code>!fling &lt;zugador&gt;</code> - Sbat un zugador a caso par la mapa.</li>
+                            <li><code>!throw &lt;zugador&gt;</code> - Tira un zugador en avanti.</li>
+                            <li><code>!launch &lt;zugador&gt;</code> - Lancia en aria un zugador.</li>
+                            <li><code>!disorient &lt;zugador&gt;</code> - Ghe fa girar la visuale al contrario a un zugador.</li>
+                            <li><code>!pants &lt;zugador&gt;</code> - Ghe cava le braghe a un zugador.</li>
+                            <li><code>!poison &lt;zugador&gt;</code> - Avelena un zugador.</li>
+                            <li><code>!freeze &lt;zugador&gt;</code> - 'Ngiacia un zugador.</li>
+                            <li><code>!blind &lt;zugador&gt;</code> - Orba un zugador.</li>
+                            <li><code>!kill &lt;zugador&gt;</code> - Copa un zugador.</li>
+                            <li><code>!respawn &lt;zugador&gt;</code> - Fa tornar en vita un zugador.</li>
+                        </ul>
+
+                        <div class="status status--info">
+                            <strong>Nota:</strong> Se te usi un comando senza specificar el nome del zugador, l'effetto el val par tuti. Esempio: <code>!burn</code> el brusa tuti.
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Zogar co i Bots Section -->
+            <section id="bots" class="content-section">
+                <h1>Zugar coi Bots - Quando te sei solo come 'n can</h1>
+                <div class="card">
+                    <div class="card__body">
+                        <p><strong>Alora, me caro,</strong> a volte capita che te sei solo e te vòi zugar istes. No sta a preoccuparte! I bots iè come i amici: quando te serve, i gh'é!</p>
+                        
+                        <h3>Prima roba: Verzer la console</h3>
+                        <p>Par comandar i bots, te ghè da verzer la console. L'é come quando te ciami el camarier al bar: te ghè da farte sentir!</p>
+                        <p><strong>S-ciacia el tasto:</strong> <code>~</code> (la tilde) - Quela vizin al numero 1, no quela che te pensi ti!</p>
+                        
+                        <h3>Seconda roba: Autenticarte</h3>
+                        <p>Prima de comandar, te ghè da dir chi che te sei. L'é come quando te 'ntri en osteria: te ghè da far capir che te sei de casa!</p>
+                        <div class="command-box">
+                            <code>/rconpassword gigiculo</code>
+                        </div>
+                        <p>Sì, ancora "gigiculo"! No l'é na fissa, l'é che l'é comodo!</p>
+                        
+                        <h3>Terza roba: Méter i bots</h3>
+                        <p><strong>Ecco el comando magico:</strong></p>
+                        <div class="command-box">
+                            <code>/rcon bot ab X</code>
+                        </div>
+                        <p>Dove "X" l'é el numero de bots che te vòi. Se te 'n meti 10, te te trovi en mezo a na barufa come a la sagra!</p>
+                        
+                        <h3>Altri comandi utili (par far el sboron)</h3>
+                        <ul>
+                            <li><code>/rcon bot difficulty</code> - Par far i bots pù bravi o pù 'mbambiti</li>
+                            <li><code>/rcon bot balance</code> - Par bilanciar le squadre come se deve</li>
+                            <li><code>/rcon bot remove</code> - Par mandar via i bots quando te sei stuf</li>
+                        </ul>
+                        
+                        <p><strong>Consiglio da amico:</strong> No sta a esagerar coi bots, senò te te trovi come 'n mat en mezo a na rissa. 'Ncomincia pian, come quando te 'mpari a nar en bici!</p>
+                        
+                        <div class="status status--info">
+                            <strong>Truchet del mestier:</strong> Se i bots i te par trop fort, recordete che anca lori i sbaglia. Iè come noialtri, ma senza el goto de vin!
+                        </div>
+                        
+                        <p><em>E recordete: el zògo l'é fat par divertirse, no par far 'ncazzar el nono! Pota, bon divertiment!</em></p>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
